@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5d5272e8-b4b2-4ab4-953f-5341bbb57875" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Assets/_EpicProject/_Test/_CDE/Interaction/3_Entrance/Prefabs/Entrance_DetectionGuard.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_EpicProject/_Test/_CDE/Interaction/3_Entrance/Prefabs/Entrance_DetectionGuard.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_EpicProject/_Test/_CDE/Interaction/3_Entrance/Scripts/Guard/GuardDetectionHandler.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_EpicProject/_Test/_CDE/Interaction/3_Entrance/Scripts/Guard/GuardDetectionHandler.cs" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Standalone Player.Start Unity">
+    <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
+      <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.0.40f1\Editor\Unity.exe" />
+      <option name="PROGRAM_PARAMETERS" value="-projectPath C:\JungleProject\EpicProject_ASC -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="C:\JungleProject\EpicProject_ASC" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="USE_EXTERNAL_CONSOLE" value="0" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Unit Tests (batch mode)" type="RunUnityExe" factoryName="Unity Executable">
+      <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.0.40f1\Editor\Unity.exe" />
+      <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath C:\JungleProject\EpicProject_ASC -testResults Logs/results.xml -logFile Logs/Editor.log -testPlatform EditMode -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="C:\JungleProject\EpicProject_ASC" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="USE_EXTERNAL_CONSOLE" value="0" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <servers />
+  </component>
+  <component name="UnityProjectConfiguration" hasMinimizedUI="true" />
+  <component name="UnityUnitTestConfiguration" currentTestLauncher="Both" />
+</project>

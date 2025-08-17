@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "id": "0",
+      "name": "Player",
+      "serialNumber": "A380-NQ",
+      "status": "HUMAN",
+      "imagePath": "StageInfos/TutorialStage/ProfileImg/Player"
+    },
+    {
+      "id": "1",
+      "name": "Rock",
+      "serialNumber": "A120-Q1",
+      "status": "HOT",
+      "imagePath": "StageInfos/TutorialStage/ProfileImg/Rock"
+    }
+  ]
+}

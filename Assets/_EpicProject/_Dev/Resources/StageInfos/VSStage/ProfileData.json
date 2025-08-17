@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "0",
+      "name": "Player",
+      "serialNumber": "A380-NQ",
+      "status": "HUMAN",
+      "imagePath": "StageInfos/VSStage/ProfileImg/Player"
+    },
+    {
+      "id": "1",
+      "name": "Sun",
+      "serialNumber": "A120-Q1",
+      "status": "HOT",
+      "imagePath": "StageInfos/VSStage/ProfileImg/Sun"
+    },
+    {
+      "id": "2",
+      "name": "Axe",
+      "serialNumber": "B271-10",
+      "status": "OBJECT",
+      "imagePath": "StageInfos/VSStage/ProfileImg/Axe"
+    }
+  ,
+    {
+      "id": "3",
+      "name": "Statue",
+      "serialNumber": "C491-1Y",
+      "status": "SOLID",
+      "imagePath": "StageInfos/VSStage/ProfileImg/OwlStatue"
+    }
+  ]
+}

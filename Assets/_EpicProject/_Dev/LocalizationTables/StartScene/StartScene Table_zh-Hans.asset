@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97269afb30aa84742ae3f3342603618a, type: 3}
+  m_Name: StartScene Table_zh-Hans
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: zh-Hans
+  m_SharedData: {fileID: 11400000, guid: dbba39f39cbf7e940b5807790f71432a, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 5962686464
+    m_Localized: 96ee7e421c8d08c488b5c0418ac95c8e
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5131838382080
+    m_Localized: '96ee7e421c8d08c488b5c0418ac95c8e[Start_CH_0]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289724428673024
+    m_Localized: 903c433060abe92459f39b0e4b47a58a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289724621611008
+    m_Localized: '903c433060abe92459f39b0e4b47a58a[Noto Sans CJK Bold Material]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289769626492928
+    m_Localized: 903c433060abe92459f39b0e4b47a58a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289769639075840
+    m_Localized: '903c433060abe92459f39b0e4b47a58a[Noto Sans CJK Bold Material]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289803390640128
+    m_Localized: 903c433060abe92459f39b0e4b47a58a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289803403223040
+    m_Localized: '903c433060abe92459f39b0e4b47a58a[Noto Sans CJK Bold Material]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289877550129152
+    m_Localized: 3631377776b0d444db7f43e94e157ed0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289877562712064
+    m_Localized: '3631377776b0d444db7f43e94e157ed0[NotoSansSC-Regular SDF Material]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289877575294976
+    m_Localized: 3631377776b0d444db7f43e94e157ed0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289877587877888
+    m_Localized: '3631377776b0d444db7f43e94e157ed0[NotoSansSC-Regular SDF Material]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289938958934016
+    m_Localized: 3631377776b0d444db7f43e94e157ed0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289938975711232
+    m_Localized: '3631377776b0d444db7f43e94e157ed0[NotoSansSC-Regular SDF Material]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289938988294144
+    m_Localized: 3631377776b0d444db7f43e94e157ed0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289939000877056
+    m_Localized: '3631377776b0d444db7f43e94e157ed0[NotoSansSC-Regular SDF Material]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289995280048128
+    m_Localized: 3631377776b0d444db7f43e94e157ed0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289995296825344
+    m_Localized: '3631377776b0d444db7f43e94e157ed0[NotoSansSC-Regular SDF Material]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 290653420871680
+    m_Localized: 903c433060abe92459f39b0e4b47a58a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 290653437648896
+    m_Localized: '903c433060abe92459f39b0e4b47a58a[Noto Sans CJK Bold Material]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 290739316023296
+    m_Localized: 903c433060abe92459f39b0e4b47a58a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 290739332800512
+    m_Localized: '903c433060abe92459f39b0e4b47a58a[Noto Sans CJK Bold Material]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 291043491143680
+    m_Localized: 3631377776b0d444db7f43e94e157ed0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 291108247003136
+    m_Localized: 3631377776b0d444db7f43e94e157ed0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 291858016591872
+    m_Localized: '3631377776b0d444db7f43e94e157ed0[NotoSansSC-Regular SDF Material]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 291916636184576
+    m_Localized: '3631377776b0d444db7f43e94e157ed0[NotoSansSC-Regular SDF Material]'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

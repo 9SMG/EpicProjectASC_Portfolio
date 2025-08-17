@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97269afb30aa84742ae3f3342603618a, type: 3}
+  m_Name: EngineBlock_zh-Hans
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: zh-Hans
+  m_SharedData: {fileID: 11400000, guid: 9c3d0e54189f5fd478f283ebabf97beb, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 56323033489408
+    m_Localized: 'bcab326fcb5fbeb4d9681fa44f3015da[Control_CH_0]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55837731545088
+    m_Localized: f13b4bde25e8464409f5674ccb5fd03c
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56299872542720
+    m_Localized: 4e230c4138c13f146b177061b0e9bb9a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58564914143232
+    m_Localized: c848aa221094fff4ca6348a9d69dbe3a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58861094920192
+    m_Localized: e11ee0b3cb747e248977d5e8fa77b120
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61675338686464
+    m_Localized: '9e38873d1df0e824f80945a51a4bfb3b[Control_IN_CH_0]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61878737264640
+    m_Localized: '0eb2de9985ff9924faa8bc853ced3405[Light_IN_CH_0]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 61999013126144
+    m_Localized: '59036274fbc3f444386df8af93613ae6[Rotate_IN_CH_0]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62125307813888
+    m_Localized: 'cb18ddb5a29d48046ab4e37914023744[Scale_IN_CH_0]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873153922818048
+    m_Localized: 96ee7e421c8d08c488b5c0418ac95c8e
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1501807749062656
+    m_Localized: 26cee5b2df1023745bcc2603c781df9a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1502065132527616
+    m_Localized: 8187262b2e635294bb35cc4a920cdcb5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1510561647386624
+    m_Localized: 70554fc3cefc5da4c9c7fc8a09d40961
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1510738034647040
+    m_Localized: 32b0388838f7c084db4339287b66d023
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6189127274291200
+    m_Localized: 'aadea5f053e9fbf468d384fdcf881ae0[Emotion_CH_0]'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

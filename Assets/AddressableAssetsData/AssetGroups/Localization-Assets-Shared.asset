@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-Shared
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-Assets-Shared
+  m_GUID: 33715db5c91dbca49a766181585a65d5
+  m_SerializeEntries:
+  - m_GUID: 3631377776b0d444db7f43e94e157ed0
+    m_Address: NotoSansSC-Regular SDF
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ja
+    - Locale-zh-Hans
+    - Locale-zh-Hant
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 418413ca23de4824cb9f4d54227a7ef6
+    m_Address: Assets/_EpicProject/_Dev/LocalizationTables/SettingUI_GameBtn Shared
+      Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4c7165e3e391b0443a72c06bced08360
+    m_Address: Assets/_EpicProject/_Dev/LocalizationTables/PopUp/PopUpUI Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a8b6df81ff67b24b9b8dab3020ad831
+    m_Address: Assets/_EpicProject/_Dev/LocalizationTables/ToolTip Table Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 903c433060abe92459f39b0e4b47a58a
+    m_Address: Noto Sans CJK Bold
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ja
+    - Locale-zh-Hans
+    - Locale-zh-Hant
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 975d73414c1db3441865615982d43922
+    m_Address: Assets/_EpicProject/_Dev/LocalizationTables/MenuScene/MenuScene Shared
+      Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9c3d0e54189f5fd478f283ebabf97beb
+    m_Address: Assets/_EpicProject/_Dev/LocalizationTables/EngineBlock Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb4c9744ce6c3284ab0d40c5bf56ba3f
+    m_Address: Assets/_EpicProject/_Dev/LocalizationTables/BlockAni/BlockAni Shared
+      Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c112b651bf6165f41afb91c83487768d
+    m_Address: Assets/_EpicProject/_Dev/LocalizationTables/StageScene/StageScene
+      Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: caa78ad40cbb0c2418fd813233a433d6
+    m_Address: Galmuri11
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    - Locale-ko
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cf0651c1c5ac8f74f8898f4b06a9a6db
+    m_Address: Assets/_EpicProject/_Dev/LocalizationTables/StageBase/StageBase Shared
+      Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cf77f85382fbe1b4592c724946c98e1f
+    m_Address: Assets/_EpicProject/_Dev/LocalizationTables/Setting Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dbba39f39cbf7e940b5807790f71432a
+    m_Address: Assets/_EpicProject/_Dev/LocalizationTables/StartScene Table Shared
+      Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: e61efa6cb890ba44ea6f6afccee07cb2, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: ac57936de5e2651418311f4938d3d5e8, type: 2}
+    - {fileID: 11400000, guid: 26a38a633a51bd24cbeb33ba6df8a8d3, type: 2}

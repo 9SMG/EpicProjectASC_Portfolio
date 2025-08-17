@@ -1,0 +1,21 @@
+{
+  "dialogues": [
+    {
+      "id": "opening_1",
+      "lines": [
+        {
+          "speaker": {
+            "ko": "",
+            "en": "",
+            "zh-Hans": ""
+          },
+          "text": {
+            "ko": "탁타타다다닥 탁탁탁",
+            "en": "clack clack clack",
+            "zh-Hans": "哒哒哒哒哒 哒哒哒"
+          }
+        }
+      ]
+    }
+  ]
+}
